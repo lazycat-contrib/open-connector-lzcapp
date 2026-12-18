@@ -17,8 +17,8 @@ application:
         ctx.headers.set("Authorization", "Bearer {{ stable_secret "open_connector_admin_token_v1" }}");
 services:
   open-connector:
-    # upstream: ghcr.io/oomol-lab/open-connector:v1.12.0
-    image: registry.lazycat.cloud/czyt/oomol-lab/open-connector:a50a52347ab8cf7e
+    # upstream: ghcr.io/oomol-lab/open-connector:v1.12.1
+    image: registry.lazycat.cloud/czyt/oomol-lab/open-connector:16e9466ecd600af1
     environment:
       - OOMOL_CONNECT_DATA_DIR=/app/data
       - OOMOL_CONNECT_ORIGIN=https://{{.S.AppDomain}}
